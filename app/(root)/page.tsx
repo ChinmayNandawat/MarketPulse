@@ -1,6 +1,6 @@
 import {Button} from "@/components/ui/button";
 import TradingViewWidget from "@/components/TradingViewWidget";
-import {MARKET_OVERVIEW_WIDGET_CONFIG} from "@/lib/constants";
+import {HEATMAP_WIDGET_CONFIG, MARKET_OVERVIEW_WIDGET_CONFIG} from "@/lib/constants";
 
 const Home = () => {
     const scriptUrl = `https://s3.tradingview.com/external-embedding/embed-widget-`;
@@ -16,7 +16,14 @@ const Home = () => {
                         height={600}
                     />
                 </div>
-
+                <div className="md-col-span xl:col-span-2">
+                    <TradingViewWidget
+                        title="Stock Heatmap"
+                        scriptUrl={`${scriptUrl}stock-heatmap.js`}
+                        config={HEATMAP_WIDGET_CONFIG}
+                        height={600}
+                    />
+                </div>
             </section>
         </div>
     )
