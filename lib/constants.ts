@@ -92,3 +92,68 @@ export const HEATMAP_WIDGET_CONFIG = {
     width: '100%',
     height: '600',
 };
+
+export const TOP_STORIES_WIDGET_CONFIG = {
+    displayMode: 'regular',
+    feedMode: 'market',
+    colorTheme: 'dark',
+    isTransparent: true,
+    locale: 'en',
+    market: 'stock',
+    width: '100%',
+    height: '600',
+};
+
+export const MARKET_DATA_WIDGET_CONFIG = {
+    title: 'Stocks',
+    width: '100%',
+    height: 600,
+    locale: 'en',
+    showSymbolLogo: true,
+    colorTheme: 'dark',
+    isTransparent: false,
+    backgroundColor: '#0F0F0F',
+    symbolsGroups: [
+        {
+            name: 'Indices',
+            symbols: [
+                { name: 'BSE:SENSEX', displayName: 'S&P SENSEX' },
+                { name: 'FOREXCOM:SPXUSD', displayName: 'S&P 500 Index' },
+                { name: 'FOREXCOM:NSXUSD', displayName: 'US 100 Cash CFD' },
+                { name: 'FOREXCOM:DJI', displayName: 'Dow Jones Industrial Average Index' },
+                { name: 'INDEX:NKY', displayName: 'Japan 225' },
+                { name: 'FOREXCOM:UKXGBP', displayName: 'FTSE 100 Index' },
+                { name: 'INDEX:DEU40', displayName: 'DAX Index' },
+            ],
+        },
+        {
+            name: 'Commodities',
+            symbols: [
+                { name: 'TVC:GOLD', displayName: 'Gold' },
+                { name: 'TVC:SILVER', displayName: 'Silver' },
+                { name: 'CAPITALCOM:COPPER', displayName: 'Copper' },
+                { name: 'TVC:UKOIL', displayName: 'Crude Oil' },
+                { name: 'CAPITALCOM:NATURALGAS', displayName: 'Natural Gas' },
+            ],
+        },
+        {
+            name: 'Crypto',
+            symbols: [
+                { name: 'BINANCE:BTCUSDT', displayName: 'Bitcoin' },
+                { name: 'BINANCE:ETHUSDT', displayName: 'Ethereum' },
+                { name: 'BINANCE:BNBUSDT', displayName: 'BNB' },
+                { name: 'BINANCE:SOLUSDT', displayName: 'Solana' },
+                { name: 'BINANCE:ADAUSDT', displayName: 'Cardano' },
+            ],
+        },
+        {
+            name: 'Forex',
+            symbols: [
+                { name: 'FX:USDINR', displayName: 'USD / INR' },
+                { name: 'FX:EURUSD', displayName: 'EUR / USD' },
+                { name: 'FX:GBPUSD', displayName: 'GBP / USD' },
+                { name: 'FX:USDJPY', displayName: 'USD / JPY' },
+            ],
+        },
+    ],
+};
