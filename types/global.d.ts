@@ -26,6 +26,16 @@ declare global {
         value?: string;
     };
 
+    type SelectFieldProps = {
+        name: string;
+        label: string;
+        placeholder: string;
+        options: readonly Option[];
+        control: Control<any>;
+        error?: FieldError;
+        required?: boolean;
+    };
+
 }
 
 export {};
