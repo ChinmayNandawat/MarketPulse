@@ -36,6 +36,12 @@ declare global {
         required?: boolean;
     };
 
+    type FooterLinkProps = {
+        text: string;
+        linkText: string;
+        href: string;
+    };
+
 }
 
 export {};

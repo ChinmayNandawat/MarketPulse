@@ -5,6 +5,7 @@ import {Button} from "@/components/ui/button";
 import InputField from "@/components/forms/InputField";
 import SelectField from "@/components/forms/SelectField";
 import {INVESTMENT_GOALS, PREFERRED_INDUSTRIES, RISK_TOLERANCE_OPTIONS} from "@/lib/constants";
+import FooterLink from "@/components/forms/FooterLink";
 
 const SignUp = () => {
     const {
@@ -98,6 +99,8 @@ const SignUp = () => {
                 <Button type="submit" disabled={isSubmitting} className="yellow-btn w-full mt-5">
                     {isSubmitting ? 'Creating Account...' : 'Start your Investing Journey '}
                 </Button>
+                
+                <FooterLink text={"Already Have an Account?"} linkText={"Sign In"} href={"/sign-in"}/>
             </form>
         </>
     )
