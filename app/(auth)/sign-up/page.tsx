@@ -34,7 +34,7 @@ const SignUp = () => {
         }
     }
     return (
-        <>
+        <div>
             <h1 className="form-title">Sign Up & Personalize</h1>
 
             <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
@@ -102,7 +102,7 @@ const SignUp = () => {
                 
                 <FooterLink text={"Already Have an Account?"} linkText={"Sign In"} href={"/sign-in"}/>
             </form>
-        </>
+        </div>
     )
 }
 export default SignUp
