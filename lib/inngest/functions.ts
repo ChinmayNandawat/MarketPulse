@@ -1,5 +1,6 @@
 import {inngest} from "@/lib/inngest/client";
 import {PERSONALIZED_WELCOME_EMAIL_PROMPT} from "@/lib/inngest/prompts";
+import {sendWelcomeEmail} from "@/lib/nodemailer";
 
 
 export const sendSignUpEmail = inngest.createFunction(
@@ -34,7 +35,7 @@ export const sendSignUpEmail = inngest.createFunction(
 
             const { data: { email, name } } = event;
 
-        //     {Send Email}
+            return await sendWelcomeEmail({ email, name, intro: introText });
         })
 
         return {
