@@ -16,14 +16,13 @@ import {useRouter} from "next/navigation";
 import {LogOut} from "lucide-react";
 import Navitems from "@/components/Navitems";
 
-const UserDropdown = () => {
+const UserDropdown = ({ user }: {user: User}) => {
     const router = useRouter();
 
     const handleSignOut = async () => {
         router.push("/sign-in");
     }
 
-    const user = {name: 'Mr. Chan', email:'heroheralal@gmail.com'}
     return (
         <DropdownMenu>
             <DropdownMenuTrigger asChild>
