@@ -3,8 +3,12 @@ import {useForm} from "react-hook-form";
 import InputField from "@/components/forms/InputField";
 import {Button} from "@/components/ui/button";
 import FooterLink from "@/components/forms/FooterLink";
+import {signInWithEmail} from "@/lib/actions/auth.action";
+import {toast} from "sonner";
+import {useRouter} from "next/navigation";
 
 const SignIn = () => {
+    const router = useRouter();
     const{
         register,
         handleSubmit,
@@ -18,11 +22,15 @@ const SignIn = () => {
     });
     const onSubmit = async (data: SignInFormData) => {
         try {
-            console.log('Sign in', data);
+            const result = await signInWithEmail(data);
+            if(result.success) router.push('/');
         } catch (e) {
             console.error(e);
+            toast.error('Sign in failed', {
+                description: e instanceof Error ? e.message : 'Failed to sign in.'
+            })
         }
-    };
+    }
     return (
         <div className="flex flex-col justify-center items-center w-full h-full">
             <h1 className="form-title">Welcome Back</h1>
@@ -33,7 +41,7 @@ const SignIn = () => {
                     placeholder="shinchan.gmail.com"
                     register={register}
                     error={errors.email}
-                    validation={{ required: 'Email is required', pattern: /^\w+@\w+\.\w+$/ }}
+                    validation={{ required: 'Email is required', pattern: /^\S+@\S+\.\S+$/ }}
                 />
                 <InputField
                     name="password"

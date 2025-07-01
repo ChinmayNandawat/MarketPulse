@@ -15,11 +15,13 @@ import {
 import {useRouter} from "next/navigation";
 import {LogOut} from "lucide-react";
 import Navitems from "@/components/Navitems";
+import {signOut} from "@/lib/actions/auth.action";
 
 const UserDropdown = ({ user }: {user: User}) => {
     const router = useRouter();
 
     const handleSignOut = async () => {
+        await signOut()
         router.push("/sign-in");
     }
 
