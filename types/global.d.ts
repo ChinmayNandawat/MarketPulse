@@ -54,6 +54,52 @@ declare global {
         email: string;
     };
 
+    type RawNewsArticle = {
+        id: number;
+        headline?: string;
+        summary?: string;
+        source?: string;
+        url?: string;
+        datetime?: number;
+        image?: string;
+        category?: string;
+        related?: string;
+    };
+
+    type Alert = {
+        id: string;
+        symbol: string;
+        company: string;
+        alertName: string;
+        currentPrice: number;
+        alertType: 'upper' | 'lower' | 'volume';
+        threshold: number;
+        changePercent?: number;
+        frequency: string;
+    };
+
+    type MarketNewsArticle = {
+        id: number;
+        headline: string;
+        summary: string;
+        source: string;
+        url: string;
+        datetime: number;
+        category: string;
+        related: string;
+        image: string;
+    };
+
+    type UserForNewsEmail = {
+        id: string;
+        email: string;
+        name: string;
+        country: string;
+        investmentGoals?: string;
+        riskTolerance?: string;
+        preferredIndustry?: string;
+    };
+
 }
 
 export {};
