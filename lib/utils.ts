@@ -55,3 +55,11 @@ export const formatDateToday = new Date().toLocaleDateString('en-US', {
   day: 'numeric',
   timeZone: 'UTC',
 });
+
+export const getFormattedTodayDate = () => new Date().toLocaleDateString('en-US', {
+  weekday: 'long',
+  year: 'numeric',
+  month: 'long',
+  day: 'numeric',
+  timeZone: 'UTC',
+});
