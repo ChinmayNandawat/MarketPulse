@@ -100,6 +100,28 @@ declare global {
         preferredIndustry?: string;
     };
 
+    type SearchCommandProps = {
+        renderAs?: 'button' | 'text';
+        label?: string;
+        initialStocks: StockWithWatchlistStatus[];
+    };
+
+    type StockWithWatchlistStatus = Stock & {
+        isInWatchlist: boolean;
+    };
+
+    type FinnhubSearchResult = {
+        symbol: string;
+        description: string;
+        displaySymbol?: string;
+        type: string;
+    };
+
+    type FinnhubSearchResponse = {
+        count: number;
+        result: FinnhubSearchResult[];
+    };
+
 }
 
 export {};
