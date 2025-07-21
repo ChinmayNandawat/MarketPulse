@@ -137,6 +137,24 @@ declare global {
         onWatchlistChange?: (symbol: string, isAdded: boolean) => void;
     };
 
+    type QuoteData = {
+        c?: number;
+        dp?: number;
+    };
+
+    type ProfileData = {
+        name?: string;
+        marketCapitalization?: number;
+    };
+
+    type FinancialsData = {
+        metric?: { [key: string]: number };
+    };
+
+    type WatchlistTableProps = {
+        watchlist: StockWithData[];
+    };
+
 }
 
 export {};

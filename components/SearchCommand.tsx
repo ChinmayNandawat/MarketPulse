@@ -7,6 +7,7 @@ import {Loader2, TrendingUp} from "lucide-react";
 import Link from "next/link";
 import {searchStocks} from "@/lib/actions/finnhub.actions";
 import {useDebounce} from "@/hooks/useDebounce";
+import WatchlistButton from "@/components/WatchlistButton";
 
 export default function SearchCommand({ renderAs = 'button', label = 'Add stock', initialStocks }: SearchCommandProps) {
     const [open, setOpen] = useState(false)
@@ -54,6 +55,14 @@ export default function SearchCommand({ renderAs = 'button', label = 'Add stock'
         setSearchTerm("");
         setStocks(initialStocks);
     }
+    const handleWatchlistChange = async (symbol: string, isAdded: boolean) => {
+        // Update current stocks
+        setStocks(
+            initialStocks?.map((stock) =>
+                stock.symbol === symbol ? { ...stock, isInWatchlist: isAdded } : stock
+            ) || []
+        );
+    };
 
     return (
         <>
@@ -100,7 +109,13 @@ export default function SearchCommand({ renderAs = 'button', label = 'Add stock'
                                                 {stock.symbol} | {stock.exchange } | {stock.type}
                                             </div>
                                         </div>
-                                        {/*<Star for future wathclist/>*/}
+                                        <WatchlistButton
+                                            symbol={stock.symbol}
+                                            company={stock.name}
+                                            isInWatchlist={stock.isInWatchlist}
+                                            onWatchlistChange={handleWatchlistChange}
+                                            type='icon'
+                                        />
                                     </Link>
                                 </li>
                             ))}
