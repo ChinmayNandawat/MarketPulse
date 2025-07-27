@@ -26,12 +26,11 @@ const Home = () => {
     return (
         <div className="flex flex-col gap-6">
 
-            {/* Welcome / Status Bar (Optional visual touch) */}
             <div className="flex items-center justify-between px-1">
                 <h1 className="text-2xl font-semibold tracking-tight text-white">Market Dashboard</h1>
-                <span className="text-xs font-medium text-emerald-400 bg-emerald-400/10 px-3 py-1 rounded-full border border-emerald-400/20">
-                    ● Market Active
-                </span>
+                {/*<span className="text-xs font-medium text-emerald-400 bg-emerald-400/10 px-3 py-1 rounded-full border border-emerald-400/20">*/}
+                {/*    ● Market Active*/}
+                {/*</span>*/}
             </div>
 
             <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 auto-rows-min">
