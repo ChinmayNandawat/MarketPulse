@@ -86,13 +86,13 @@ export const WELCOME_EMAIL_TEMPLATE = `<!DOCTYPE html>
                     
                     <tr>
                         <td align="left" class="mobile-header-padding" style="padding: 40px 40px 20px 40px;">
-                            <img src="https://ik.imagekit.io/xzdxfqqdt/logo.png" alt="MarketPulse Logo" width="150" style="max-width: 100%; height: auto;">
+                            <img src="https://ik.imagekit.io/xzdxfqqdt/logo-transparent.png" alt="MarketPulse Logo" width="150" style="max-width: 100%; height: auto;">
                         </td>
                     </tr>
                     
                     <tr>
                         <td align="center" class="dashboard-preview" style="padding: 40px 40px 0px 40px;">
-                            <img src="https://ik.imagekit.io/xzdxfqqdt/dashboard-preview.png" alt="MarketPulse Dashboard Preview" width="100%" style="max-width: 520px; width: 100%; height: auto; border-radius: 12px; border: 1px solid #30333A;">
+                            <img src="https://ik.imagekit.io/xzdxfqqdt/dashboard-preview-v4.png" alt="MarketPulse Dashboard Preview" width="100%" style="max-width: 520px; width: 100%; height: auto; border-radius: 12px; border: 1px solid #30333A;">
                         </td>
                     </tr>
                     
@@ -122,7 +122,7 @@ export const WELCOME_EMAIL_TEMPLATE = `<!DOCTYPE html>
                             <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 0 40px 0; width: 100%;">
                                 <tr>
                                     <td align="center">
-                                        <a href="https://stock-market-dev.vercel.app/" style="display: block; width: 100%; background: linear-gradient(135deg, #FDD458 0%, #E8BA40 100%); color: #000000; text-decoration: none; padding: 16px 32px; border-radius: 8px; font-size: 16px; font-weight: 500; line-height: 1; text-align: center; box-sizing: border-box;">
+                                        <a href="https://market-pulse-blond-pi.vercel.app/" style="display: block; width: 100%; background: linear-gradient(135deg, #FDD458 0%, #E8BA40 100%); color: #000000; text-decoration: none; padding: 16px 32px; border-radius: 8px; font-size: 16px; font-weight: 500; line-height: 1; text-align: center; box-sizing: border-box;">
                                             Start the Engine!
                                         </a>
                                     </td>
@@ -132,8 +132,8 @@ export const WELCOME_EMAIL_TEMPLATE = `<!DOCTYPE html>
                             <p class="mobile-text dark-text-muted" style="margin: 40px 0 0 0; font-size: 14px; line-height: 1.5; color: #CCDADC !important; text-align: center;">
                                MarketPulse HQ (Not the Principal's Office)<br>
                                 <a href="#" style="color: #CCDADC !important; text-decoration: underline;">Unsubscribe</a> | 
-                                <a href="https://github.com/ChinmayNandawat" style="color: #CCDADC !important; text-decoration: underline;">Visit MarketPulse</a><br>
-                                © 2025 MarketPulse
+                                <a href="https://market-pulse-blond-pi.vercel.app/" style="color: #CCDADC !important; text-decoration: underline;">Visit MarketPulse</a><br>
+                                © 2025 MarketPulse Made by Chinmay Nandawat
                             </p>
                         </td>
                     </tr>
@@ -240,7 +240,7 @@ export const NEWS_SUMMARY_EMAIL_TEMPLATE = `<!DOCTYPE html>
                     <!-- Header with Logo -->
                     <tr>
                         <td align="left" class="mobile-header-padding" style="padding: 40px 40px 20px 40px;">
-                            <img src="https://ik.imagekit.io/xzdxfqqdt/logo.png" alt="MarketPulse Logo" width="150" style="max-width: 100%; height: auto;">
+                            <img src="https://ik.imagekit.io/xzdxfqqdt/logo-transparent.png" alt="MarketPulse Logo" width="150" style="max-width: 100%; height: auto;">
                         </td>
                     </tr>
                     
@@ -268,10 +268,10 @@ export const NEWS_SUMMARY_EMAIL_TEMPLATE = `<!DOCTYPE html>
                                 </p>
                                 <p style="margin: 0 0 10px 0; font-size: 14px; line-height: 1.5; color: #CCDADC !important;">
                                     <a href="#" style="color: #CCDADC !important; text-decoration: underline;">Unsubscribe</a> | 
-                                    <a href="https://github.com/ChinmayNandawat" style="color: #CCDADC !important; text-decoration: underline;">Visit MarketPulse</a>
+                                    <a href="https://market-pulse-blond-pi.vercel.app/" style="color: #CCDADC !important; text-decoration: underline;">Visit MarketPulse</a>
                                 </p>
                                 <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #CCDADC !important;">
-                                    © 2025 MarketPulse
+                                    © 2025 MarketPulse Made By Chinmay Nandawat
                                 </p>
                             </div>
                         </td>

@@ -20,6 +20,7 @@ const SignIn = () => {
         },
         mode: 'onBlur',
     });
+
     const onSubmit = async (data: SignInFormData) => {
         try {
             const result = await signInWithEmail(data);
@@ -31,32 +32,38 @@ const SignIn = () => {
             })
         }
     }
+
     return (
-        <div className="flex flex-col justify-center items-center w-full h-full">
-            <h1 className="form-title">Welcome Back</h1>
-            <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
-                <InputField
-                    name="email"
-                    label="Email"
-                    placeholder="shinchan.gmail.com"
-                    register={register}
-                    error={errors.email}
-                    validation={{ required: 'Email is required', pattern: /^\S+@\S+\.\S+$/ }}
-                />
-                <InputField
-                    name="password"
-                    label="Password"
-                    placeholder="Enter your password"
-                    type="password"
-                    register={register}
-                    error={errors.password}
-                    validation={{ required: 'Password is required', minLength: 8 }}
-                />
-                <Button type="submit" disabled={isSubmitting} className="yellow-btn w-full mt-5">
-                    {isSubmitting ? 'Signing In' : 'Sign In'}
-                </Button>
-                <FooterLink text="Don't have an account?" linkText="Create an account" href="/sign-up" />
-            </form>
+        <div className="flex flex-col justify-center items-center w-full h-full px-4">
+            <div className="w-full max-w-md space-y-8">
+                <h1 className="form-title text-center text-3xl">Welcome Back</h1>
+
+                <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
+                    <InputField
+                        name="email"
+                        label="Email"
+                        placeholder="shinchan.gmail.com"
+                        register={register}
+                        error={errors.email}
+                        validation={{ required: 'Email is required', pattern: /^\S+@\S+\.\S+$/ }}
+                    />
+                    <InputField
+                        name="password"
+                        label="Password"
+                        placeholder="Enter your password"
+                        type="password"
+                        register={register}
+                        error={errors.password}
+                        validation={{ required: 'Password is required', minLength: 8 }}
+                    />
+                    <Button type="submit" disabled={isSubmitting} className="yellow-btn w-full !mt-6 text-lg py-6">
+                        {isSubmitting ? 'Signing In' : 'Sign In'}
+                    </Button>
+                    <div className="text-center">
+                        <FooterLink text="Don't have an account?" linkText="Create an account" href="/sign-up" />
+                    </div>
+                </form>
+            </div>
         </div>
     )
 }

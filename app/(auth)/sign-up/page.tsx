@@ -42,74 +42,86 @@ const SignUp = () => {
         }
     }
     return (
-        <div>
-            <h1 className="form-title">Sign Up & Personalize</h1>
+        <div className="flex flex-col justify-center items-center w-full h-full px-4 py-8">
+            {/* Consistent Wrapper with Sign In */}
+            <div className="w-full max-w-md space-y-8">
 
-            <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
-                <InputField
-                    name = "fullName"
-                    label = "Full Name"
-                    placeholder="Shin Chan"
-                    register={register}
-                    error={errors.fullName}
-                    validation={{required: 'Full Name is required', minLength: 2}}
-                />
-                <InputField
-                    name = "email"
-                    label = "Email"
-                    placeholder="shin.chan@gmail.com"
-                    register={register}
-                    error={errors.email}
-                    validation={{ required: 'Email is required', pattern: /^\S+@\S+\.\S+$/, message: 'Enter valid email address'}}
-                />
-                <InputField
-                    name="password"
-                    label="Password"
-                    placeholder="Enter a strong password"
-                    type="password"
-                    register={register}
-                    error={errors.password}
-                    validation={{ required: 'Password is required', minLength: 8 }}
-                />
+                <div className="text-center">
+                    <h1 className="form-title text-3xl">Sign Up & Personalize</h1>
+                </div>
 
-                {/*Country*/}
+                <form onSubmit={handleSubmit(onSubmit)} className="space-y-5">
 
-                <SelectField
-                    name="investmentGoals"
-                    label="Investment Goals"
-                    placeholder="Select your investment goal"
-                    options={INVESTMENT_GOALS}
-                    control={control}
-                    error={errors.investmentGoals}
-                    required
-                />
-                <SelectField
-                    name="riskTolerance"
-                    label="Risk Tolerance"
-                    placeholder="Select your risk level"
-                    options={RISK_TOLERANCE_OPTIONS}
-                    control={control}
-                    error={errors.riskTolerance}
-                    required
-                />
-                <SelectField
-                    name="preferredIndustry"
-                    label="Preferred Industry"
-                    placeholder="Select your preferred industry"
-                    options={PREFERRED_INDUSTRIES}
-                    control={control}
-                    error={errors.preferredIndustry}
-                    required
-                />
+                    {/* Account Section */}
+                    <div className="space-y-4">
+                        <InputField
+                            name="fullName"
+                            label="Full Name"
+                            placeholder="Shin Chan"
+                            register={register}
+                            error={errors.fullName}
+                            validation={{required: 'Full Name is required', minLength: 2}}
+                        />
+                        <InputField
+                            name="email"
+                            label="Email"
+                            placeholder="shin.chan@gmail.com"
+                            register={register}
+                            error={errors.email}
+                            validation={{ required: 'Email is required', pattern: /^\S+@\S+\.\S+$/, message: 'Enter valid email address'}}
+                        />
+                        <InputField
+                            name="password"
+                            label="Password"
+                            placeholder="Enter a strong password"
+                            type="password"
+                            register={register}
+                            error={errors.password}
+                            validation={{ required: 'Password is required', minLength: 8 }}
+                        />
+                    </div>
 
-                {/*Preferred Industry*/}
+                    <div className="space-y-4">
+                        <SelectField
+                            name="investmentGoals"
+                            label="Investment Goals"
+                            placeholder="Select your investment goal"
+                            options={INVESTMENT_GOALS}
+                            control={control}
+                            error={errors.investmentGoals}
+                            required
+                        />
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <SelectField
+                                name="riskTolerance"
+                                label="Risk Tolerance"
+                                placeholder="Select level"
+                                options={RISK_TOLERANCE_OPTIONS}
+                                control={control}
+                                error={errors.riskTolerance}
+                                required
+                            />
+                            <SelectField
+                                name="preferredIndustry"
+                                label="Preferred Industry"
+                                placeholder="Select industry"
+                                options={PREFERRED_INDUSTRIES}
+                                control={control}
+                                error={errors.preferredIndustry}
+                                required
+                            />
+                        </div>
+                    </div>
 
-                <Button type="submit" disabled={isSubmitting} className="yellow-btn w-full mt-5">
-                    {isSubmitting ? 'Creating Account...' : 'Start your Investing Journey '}
-                </Button>
-                
-                <FooterLink text={"Already Have an Account?"} linkText={"Sign In"} href={"/sign-in"}/>
-            </form>
+                    <Button type="submit" disabled={isSubmitting} className="yellow-btn w-full !mt-8 text-lg py-6">
+                        {isSubmitting ? 'Creating Account...' : 'Start Your Investing Journey'}
+                    </Button>
+
+                    <div className="text-center">
+                        <FooterLink text={"Already Have an Account?"} linkText={"Sign In"} href={"/sign-in"}/>
+                    </div>
+                </form>
+            </div>
         </div>
     )
 }
