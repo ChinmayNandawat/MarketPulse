@@ -35,7 +35,7 @@ const Layout = async ({ children }: { children : React.ReactNode }) => {
                     </div>
                 </div>
 
-                <div className="flex-1 relative min-h-screen overflow-hidden">
+                <div className="relative hidden lg:flex h-full flex-1 relative min-h-screen overflow-hidden">
                     <Image src="/assets/images/dashboard-v4.png" alt="Dashboard Preview" fill priority className="object-cover object-left-top"
                     />
                 </div>
